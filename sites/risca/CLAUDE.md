@@ -5,9 +5,10 @@
 ## Negócio
 - Barbearia de bairro com hora marcada. Objetivo único da página: **agendar horário**
   (todos os CTAs dizem exatamente "Agendar horário" e apontam para `#agendar`).
+- Direção de texto (voz, tom, regras, jornada por seção): `docs/copy.md`. Todo texto novo segue ela.
 - Estrutura: padrão Profitize "serviço local com agendamento" (header com status ao
   vivo → hero → serviços → 3 blocos de mecanismo → processo em etapas → formulário de
-  4 campos → fechamento → rodapé). Sem prova social numérica nem depoimentos até a
+  4 campos → dúvidas (FAQ) → fechamento → rodapé). Sem prova social numérica nem depoimentos até a
   barbearia fornecer dados reais.
 
 ## Direção de arte
@@ -32,4 +33,6 @@
 
 ## Decisões
 - Horários aparecem no HTML (hero e rodapé) e no `config.js`. Ao mudar, alterar os três e o JSON-LD.
+- O FAQ existe no HTML e no JSON-LD `FAQPage`. Ao mudar uma resposta, alterar os dois.
+- A opção "Quem estiver livre" do campo barbeiro é comparada em `booking.js`. Mudou o texto, muda lá também.
 - Formulário sem backend: o pedido só é enviado quando o cliente abre o WhatsApp; nunca mostrar "agendado" antes disso.

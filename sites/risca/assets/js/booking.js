@@ -23,10 +23,10 @@ function fillSlots(select, config) {
 }
 
 const RULES = {
-  nome: (v) => (v.trim().length >= 2 ? '' : 'Diga como a gente te chama.'),
-  servico: (v) => (v ? '' : 'Escolha um serviço.'),
-  barbeiro: (v) => (v ? '' : 'Escolha um barbeiro ou "Tanto faz".'),
-  quando: (v) => (v ? '' : 'Escolha o dia e o período.'),
+  nome: (v) => (v.trim().length >= 2 ? '' : 'Como a gente te chama? Escreva seu nome.'),
+  servico: (v) => (v ? '' : 'Escolha o serviço que você quer fazer.'),
+  barbeiro: (v) => (v ? '' : 'Escolha um barbeiro ou "Quem estiver livre".'),
+  quando: (v) => (v ? '' : 'Escolha o dia e o período em que você quer vir.'),
 };
 
 function showError(field, msg) {
@@ -37,11 +37,11 @@ function showError(field, msg) {
 
 function buildMessage(form) {
   const opt = form.quando.selectedOptions[0];
-  const barber = form.barbeiro.value === 'Tanto faz' ? 'com qualquer barbeiro' : `com ${form.barbeiro.value}`;
+  const barber = form.barbeiro.value === 'Quem estiver livre' ? 'com quem estiver livre' : `com o ${form.barbeiro.value}`;
   return [
-    `Olá! Sou ${form.nome.value.trim()} e quero agendar ${form.servico.value.toLowerCase()} ${barber}.`,
-    `Quando: ${opt?.textContent}.`,
-    'Pode confirmar o horário?',
+    `Olá! Aqui é ${form.nome.value.trim()}. Quero agendar ${form.servico.value.toLowerCase()} ${barber}.`,
+    `Dia e período: ${opt?.textContent}.`,
+    'Você confirma o horário pra mim?',
   ].join('\n');
 }
 
@@ -90,7 +90,7 @@ export function initBooking(config) {
   copyBtn.addEventListener('click', async () => {
     try {
       await navigator.clipboard.writeText(msgBox.textContent);
-      copyStatus.textContent = 'Mensagem copiada.';
+      copyStatus.textContent = 'Mensagem copiada. Agora é só colar no WhatsApp da barbearia.';
     } catch {
       copyStatus.textContent = 'Não deu pra copiar automaticamente. Selecione o texto acima.';
     }

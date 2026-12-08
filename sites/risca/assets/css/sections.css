@@ -1,6 +1,6 @@
 /* ===== Hero ===== */
 .hero { display: grid; gap: var(--s-6); padding-block: clamp(2rem, 5vw, 4.5rem) var(--s-4); }
-.hero h1 { font-size: var(--fs-h1); line-height: .92; letter-spacing: -.015em; margin-top: var(--s-2); }
+.hero h1 { font-size: var(--fs-h1); line-height: 1.04; letter-spacing: -.015em; margin-top: var(--s-2); }
 .hero h1 .cut { display: block; color: var(--color-accent); }
 .hero__lede { font-size: var(--fs-l); line-height: 1.5; color: var(--color-ink-soft); max-width: 40ch; margin-top: var(--s-3); }
 .hero__cta { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: var(--s-4); }
@@ -93,9 +93,26 @@
 .linklike { background: none; border: 0; padding: .5rem 0; min-height: 44px; font: 600 var(--fs-s) var(--font-text); color: var(--color-ink); text-decoration: underline; cursor: pointer; }
 [hidden] { display: none !important; }
 
+/* ===== Dúvidas ===== */
+.faq { margin-top: var(--s-4); border-top: 1px solid var(--color-rule); max-width: 52rem; }
+.faq details { border-bottom: 1px solid var(--color-rule); }
+.faq summary {
+  display: flex; justify-content: space-between; align-items: center; gap: var(--s-2);
+  min-height: 44px; padding: var(--s-2) 0; cursor: pointer; list-style: none;
+  font-size: var(--fs-m); font-weight: 600;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; flex: none; font: 300 1.75rem/1 var(--font-text); color: var(--color-accent); transition: transform var(--dur-fast) var(--ease-out); }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq summary:hover { color: var(--color-accent); }
+.faq details p { padding: 0 0 var(--s-3); max-width: 60ch; color: var(--color-ink-soft); }
+.faq details p a { font-weight: 600; }
+
 /* ===== Fechamento e rodapé ===== */
 .end { text-align: center; }
-.end h2 { font-size: clamp(2.75rem, 1.5rem + 6vw, 7.5rem); }
+.end .label { justify-content: center; }
+.end h2 { font-size: clamp(2.5rem, 1.4rem + 5vw, 6.5rem); max-width: 16ch; margin: var(--s-2) auto 0; }
+.end__lede { font-size: var(--fs-l); color: var(--color-ink-soft); margin-top: var(--s-3); }
 .end .btn { margin-top: var(--s-4); }
 .footer { border-top: 6px solid transparent; border-image: var(--pole) 1; padding-block: var(--s-6) var(--s-3); }
 .footer__grid { display: grid; gap: var(--s-4); }
