@@ -30,7 +30,7 @@
 ## Pendências do cliente (não inventar)
 - Número de WhatsApp (`config.js → whatsapp`, só dígitos com 55 + DDD). Sem ele o envio direto fica desligado e o site oferece copiar a mensagem.
 - Logotipo oficial (hoje o logo é tipográfico "SEVEN BARBER"); paleta pode ser ajustada a ele.
-- Instagram, CNPJ (rodapé, marcados com `.pend`).
+- Instagram já é @sev7enbarber (rodapé + JSON-LD sameAs). CNPJ (rodapé, marcados com `.pend`).
 - Confirmar preços, durações, horários, nomes da equipe e processo (hoje são exemplos — aviso no rodapé).
 - Fotos reais: cadeira 4:5, espelho 5:4, navalha 5:4, equipe 5:4 (substituir os `.photo`).
 - Domínio: hoje `sevenbarber-chapadao.vercel.app` (canonical e og:image absolutos). Se vier domínio próprio, trocar os dois.
