@@ -24,7 +24,7 @@ function fillSlots(select, config) {
 
 const RULES = {
   nome: (v) => (v.trim().length >= 2 ? '' : 'Como a gente te chama? Escreva seu nome.'),
-  servico: (v) => (v ? '' : 'Escolha o serviço que você quer fazer.'),
+  servico: (v) => (v ? '' : 'Escolha o corte que você quer fazer.'),
   barbeiro: (v) => (v ? '' : 'Escolha um barbeiro ou "Quem estiver livre".'),
   quando: (v) => (v ? '' : 'Escolha o dia e o período em que você quer vir.'),
 };
@@ -50,9 +50,12 @@ export function initBooking(config) {
   if (!form) return;
   fillSlots(form.quando, config);
 
-  // Linhas da placa de preços pré-selecionam o serviço.
+  // Links do cardápio e da equipe já preenchem o formulário.
   document.querySelectorAll('[data-service]').forEach((a) => {
     a.addEventListener('click', () => { form.servico.value = a.dataset.service; showError(form.servico, ''); });
+  });
+  document.querySelectorAll('[data-barber]').forEach((a) => {
+    a.addEventListener('click', () => { form.barbeiro.value = a.dataset.barber; showError(form.barbeiro, ''); });
   });
 
   Object.keys(RULES).forEach((name) => {
@@ -92,7 +95,7 @@ export function initBooking(config) {
       await navigator.clipboard.writeText(msgBox.textContent);
       copyStatus.textContent = 'Mensagem copiada. Agora é só colar no WhatsApp da barbearia.';
     } catch {
-      copyStatus.textContent = 'Não deu pra copiar automaticamente. Selecione o texto acima.';
+      copyStatus.textContent = 'Não deu para copiar automaticamente. Selecione o texto acima.';
     }
   });
 

@@ -1,29 +1,33 @@
 /*
-  VOICE   barbearia de bairro, direta, "a gente"; fato no lugar de adjetivo
-  IDEA    a placa esmaltada de preços e o poste listrado de barbeiro
-  PICTURE foto da cadeira com o poste ao lado; placa escura com os preços
-  COLOUR  papel quente dominante, tinta quase preta, vermelho-sangue de poste como acento
-  TYPE    Anton (letreiro condensado) + Inter (texto)
-  LAYOUT  página única por âncora: header, hero, serviços, mecanismo, 40 minutos, agendar, fechamento, rodapé
+  MARCA   Sev7en Barber — Av. Tocantins, 184, Flamboyant, Chapadão do Sul (MS). Instagram @sev7enbarber.
+  VOICE   "dia de rei": confiante e jovem, sem arrogância; fala "você" e "a gente"
+  IDEA    a coroa do logo + a fachada preta: a barbearia como lugar de rei
+  PICTURE fotos reais dos cortes (Instagram); fachada e cadeira da casa
+  COLOUR  preto dominante, dourado do logo como acento, branco quente no texto
+  TYPE    Anton (o mesmo letreiro condensado dos posts) + Inter (texto). O logo entra como imagem.
+  LAYOUT  página única: header, hero, cortes, galeria, a casa, como agendar, agendar, dúvidas, fechamento, rodapé
 */
 :root {
-  color-scheme: light;
+  color-scheme: dark;
 
   /* cor — função, não nome */
-  --color-bg: #e8dfcd;
-  --color-surface: #f4eee1;
-  --color-ink: #131110;
-  --color-ink-soft: #3d3730;
-  --color-muted: #5e584f;          /* 5,3:1 sobre --color-bg */
-  --color-accent: #9b2a1c;         /* 6,3:1 sobre --color-bg */
-  --color-accent-light: #d4705e;   /* sobre fundo escuro */
-  --color-board: #161210;
-  --color-board-text: #f4eee1;
-  --color-board-muted: #a39c91;    /* 6:1 sobre --color-board */
-  --color-rule: rgba(19, 17, 16, .16);
-  --color-rule-dark: rgba(244, 238, 225, .18);
-  --color-danger: #9b2a1c;
-  --color-focus: #1d5fd1;
+  --color-bg: #0a0a0a;
+  --color-surface: #141311;
+  --color-surface-2: #1d1b18;
+  --color-field: #1d1b18;
+  --color-ink: #f3eee5;
+  --color-ink-soft: #d2cbbf;
+  --color-muted: #a29b90;          /* 7:1 sobre --color-bg, 6,4:1 sobre --color-surface */
+  --color-accent: #cfa64b;         /* dourado do logo, clareado para texto: 8,9:1 sobre --color-bg */
+  --color-accent-light: #e6c77c;
+  --color-on-accent: #0a0a0a;
+  --color-field-border: #6b655c;   /* 3:1 sobre --color-field */
+  --color-rule: rgba(243, 238, 229, .14);
+  --color-rule-strong: rgba(243, 238, 229, .28);
+  --color-success: #5fcf7c;
+  --color-danger: #ff8a7a;
+  --color-focus: #8ab4ff;
+  --color-veil: rgba(10, 10, 10, .9);
 
   /* tipografia */
   --font-display: 'Anton', 'Impact', 'Arial Narrow', sans-serif;
@@ -44,11 +48,14 @@
 
   /* forma e movimento */
   --radius: 2px;
-  --shadow: 0 18px 44px rgba(19, 17, 16, .14);
+  --shadow: 0 20px 50px rgba(0, 0, 0, .55);
+  --glow: 0 0 0 1px rgba(207, 166, 75, .35), 0 18px 60px rgba(207, 166, 75, .12);
   --ease-out: cubic-bezier(.22, 1, .36, 1);
   --ease-io: cubic-bezier(.76, 0, .24, 1);
   --dur-fast: .2s;
   --dur-slow: .7s;
 
-  --pole: repeating-linear-gradient(-60deg, var(--color-accent) 0 14px, var(--color-surface) 14px 28px, #1f3f6e 28px 34px, var(--color-surface) 34px 48px);
+  /* poste de barbeiro nas cores da casa */
+  --pole: repeating-linear-gradient(-60deg, var(--color-accent) 0 14px, var(--color-ink) 14px 28px, #1d1b18 28px 34px, var(--color-ink) 34px 48px);
+  --gold-line: linear-gradient(90deg, transparent, var(--color-accent), transparent);
 }

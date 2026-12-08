@@ -3,17 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Seven Barber — Barbearia em Chapadão do Sul com hora marcada</title>
-<meta name="claude:search" content="Site de uma página para uma barbearia de bairro, com placa de preços, horário de funcionamento ao vivo, perguntas frequentes e agendamento que monta o pedido para o WhatsApp. Visual de papel quente, letreiro condensado e poste listrado de barbeiro. Landing page de serviço local com hora marcada.">
-<meta name="description" content="Seven Barber, barbearia no Flamboyant em Chapadão do Sul (MS). Corte e barba com hora marcada: você chega, senta e sai pronto. Preço na parede e o barbeiro que você escolher.">
-<meta name="theme-color" content="#e8dfcd">
+<title>Sev7en Barber — Barbearia em Chapadão do Sul · Agende pelo WhatsApp</title>
+<meta name="claude:search" content="Site de uma página da barbearia Sev7en Barber, em Chapadão do Sul (MS): cardápio de cortes, galeria com fotos reais, equipe, avaliações do Google, horário ao vivo, perguntas frequentes e agendamento que monta o pedido para o WhatsApp. Visual preto e dourado com a coroa do logo.">
+<meta name="description" content="Sev7en Barber, no Flamboyant em Chapadão do Sul (MS). Jit fade, taper, social na tesoura, platinado e tranças. Segunda a sábado, 7h às 19h. Agende seu horário pelo WhatsApp.">
+<meta name="theme-color" content="#0a0a0a">
 <link rel="canonical" href="https://sevenbarber-chapadao.vercel.app/">
+<link rel="icon" href="assets/img/logo-v7.png" type="image/png">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:site_name" content="Seven Barber">
-<meta property="og:title" content="Seven Barber — Chegou, sentou, saiu na régua">
-<meta property="og:description" content="Hora marcada de verdade, preço na parede e o barbeiro que você escolher. Garanta sua cadeira pelo WhatsApp.">
+<meta property="og:site_name" content="Sev7en Barber">
+<meta property="og:title" content="Sev7en Barber — Seu dia de rei começa na cadeira">
+<meta property="og:description" content="Do social ao jit fade, do platinado às tranças. Segunda a sábado, 7h às 19h, na Av. Tocantins, 184. Agende pelo WhatsApp.">
 <meta property="og:image" content="https://sevenbarber-chapadao.vercel.app/assets/img/og.jpg">
 <meta property="og:url" content="https://sevenbarber-chapadao.vercel.app/">
 <meta property="og:image:width" content="1200">
@@ -22,7 +23,8 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700&display=swap">
+<link rel="preload" as="image" href="assets/img/hero-corte.webp" fetchpriority="high">
 <link rel="stylesheet" href="assets/css/tokens.css">
 <link rel="stylesheet" href="assets/css/base.css">
 <link rel="stylesheet" href="assets/css/components.css">
@@ -32,16 +34,19 @@
 {
   "@context": "https://schema.org",
   "@type": "BarberShop",
-  "name": "Seven Barber",
+  "name": "Sev7en Barber",
+  "alternateName": "Seven Barber",
+  "url": "https://sevenbarber-chapadao.vercel.app/",
+  "image": "https://sevenbarber-chapadao.vercel.app/assets/img/og.jpg",
+  "logo": "https://sevenbarber-chapadao.vercel.app/assets/img/logo-v7.png",
+  "telephone": "+55 67 99659-3714",
   "address": { "@type": "PostalAddress", "streetAddress": "Av. Tocantins, 184 - Flamboyant", "addressLocality": "Chapadão do Sul", "addressRegion": "MS", "postalCode": "79560-000", "addressCountry": "BR" },
   "geo": { "@type": "GeoCoordinates", "latitude": -18.7893609, "longitude": -52.6104856 },
-  "sameAs": ["https://www.instagram.com/sev7enbarber/"],
   "hasMap": "https://www.google.com/maps/search/?api=1&query=SEVEN+BARBER+Av.+Tocantins+184+Chapad%C3%A3o+do+Sul+MS",
-  "description": "Barbearia no Flamboyant, em Chapadão do Sul, com hora marcada. Corte e barba em 40 minutos, preço na parede e o barbeiro que você escolher.",
-  "priceRange": "R$ 15–85",
+  "sameAs": ["https://www.instagram.com/sev7enbarber/"],
+  "description": "Barbearia no Flamboyant, em Chapadão do Sul. Cortes do básico ao avançado: social, jit fade, taper fade, freestyle, platinado e tranças.",
   "openingHoursSpecification": [
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "20:00" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "18:00" }
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "07:00", "closes": "19:00" }
   ]
 }
 </script>
@@ -50,11 +55,12 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "Preciso pagar alguma coisa para agendar?", "acceptedAnswer": { "@type": "Answer", "text": "Não. Agendar é só mandar uma mensagem. Você paga na barbearia, depois do corte, o valor que está na tabela." } },
-    { "@type": "Question", "name": "Como eu sei que o horário ficou marcado?", "acceptedAnswer": { "@type": "Answer", "text": "A barbearia responde no WhatsApp com o horário exato. A cadeira está no seu nome a partir dessa resposta." } },
-    { "@type": "Question", "name": "Não sei que corte pedir. E agora?", "acceptedAnswer": { "@type": "Answer", "text": "Normal. Antes de começar, você conta como usa o cabelo no dia a dia e o barbeiro sugere. A tesoura só encosta depois que vocês combinam." } },
-    { "@type": "Question", "name": "Posso levar meu filho?", "acceptedAnswer": { "@type": "Answer", "text": "Pode. O corte infantil é para crianças até 10 anos. Agende escolhendo Infantil no serviço." } },
-    { "@type": "Question", "name": "Preciso mudar o horário. Como faço?", "acceptedAnswer": { "@type": "Answer", "text": "Responda na mesma conversa do WhatsApp, o quanto antes. A gente procura outro horário para você." } }
+    { "@type": "Question", "name": "Quanto custa o corte?", "acceptedAnswer": { "@type": "Answer", "text": "O valor depende do corte. Pergunte no WhatsApp na hora de agendar e você já vem sabendo o preço." } },
+    { "@type": "Question", "name": "Que dias e horários vocês atendem?", "acceptedAnswer": { "@type": "Answer", "text": "De segunda a sábado, das 7h às 19h. Domingo a casa fecha." } },
+    { "@type": "Question", "name": "Preciso pagar alguma coisa para agendar?", "acceptedAnswer": { "@type": "Answer", "text": "Não. Agendar é só mandar a mensagem pelo WhatsApp. O pagamento é na barbearia." } },
+    { "@type": "Question", "name": "Como eu sei que o horário ficou marcado?", "acceptedAnswer": { "@type": "Answer", "text": "A barbearia responde no WhatsApp com o horário exato. A cadeira é sua a partir dessa resposta." } },
+    { "@type": "Question", "name": "Vocês fazem tranças?", "acceptedAnswer": { "@type": "Answer", "text": "Fazemos, em parceria com a DNA Afro by Ane Braids. Dá para combinar a trança com o taper fade." } },
+    { "@type": "Question", "name": "Não sei que corte pedir. E agora?", "acceptedAnswer": { "@type": "Answer", "text": "Mande uma foto de referência no WhatsApp ou converse com o barbeiro antes de começar. Ele te ajuda a escolher." } }
   ]
 }
 </script>
@@ -65,164 +71,187 @@
 
 <header class="header">
   <div class="wrap header__row">
-    <a class="logo" href="#topo" aria-label="Seven Barber, voltar ao topo">SEVEN <span>BARBER</span></a>
+    <a class="logo" href="#topo"><img src="assets/img/logo-sev7en.png" width="251" height="189" alt="Sev7en Barber, voltar ao topo"></a>
     <nav class="nav" aria-label="Seções">
-      <a href="#servicos"><span class="num">01</span>Preços</a>
-      <a href="#como"><span class="num">02</span>Por que aqui</a>
-      <a href="#tempo"><span class="num">03</span>Na cadeira</a>
+      <a href="#cortes"><span class="num">01</span>Cortes</a>
+      <a href="#casa"><span class="num">02</span>A casa</a>
+      <a href="#equipe"><span class="num">03</span>Barbeiros</a>
       <a href="#agendar"><span class="num">04</span>Agendar</a>
     </nav>
-    <p class="status" aria-live="polite"><span data-status>Ter a sex 9h–20h · sáb 8h–18h</span></p>
+    <p class="status" aria-live="polite"><span data-status>Seg a sáb · 7h às 19h</span></p>
     <a class="btn header__cta" href="#agendar">Agendar horário</a>
     <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
   </div>
 </header>
 <nav class="menu" id="menu" aria-label="Menu">
   <ol>
-    <li><a href="#servicos"><span class="num">01</span>Preços</a></li>
-    <li><a href="#como"><span class="num">02</span>Por que aqui</a></li>
-    <li><a href="#tempo"><span class="num">03</span>Na cadeira</a></li>
+    <li><a href="#cortes"><span class="num">01</span>Cortes</a></li>
+    <li><a href="#casa"><span class="num">02</span>A casa</a></li>
+    <li><a href="#equipe"><span class="num">03</span>Barbeiros</a></li>
     <li><a href="#agendar"><span class="num">04</span>Agendar</a></li>
     <li><a href="#duvidas"><span class="num">05</span>Dúvidas</a></li>
   </ol>
-  <p class="status menu__status"><span data-status>Ter a sex 9h–20h · sáb 8h–18h</span></p>
+  <p class="status menu__status"><span data-status>Seg a sáb · 7h às 19h</span></p>
   <a class="btn btn--block" href="#agendar">Agendar horário</a>
 </nav>
 
 <main id="conteudo">
 
-  <!-- 1. Hero: o desejo -->
+  <!-- 1. Hero -->
   <section class="wrap hero" aria-labelledby="hero-title">
     <div>
-      <p class="label">Seven Barber · Chapadão do Sul</p>
-      <h1 id="hero-title">Chegou, sentou, <span class="cut">saiu na régua.</span></h1>
-      <p class="hero__lede">Sua cadeira fica reservada no seu nome. Corte e barba em 40 minutos, com o barbeiro que você escolheu e o preço que está na parede. Sem fila e sem surpresa no caixa.</p>
+      <p class="label">Barbearia · Flamboyant, Chapadão do Sul</p>
+      <h1 id="hero-title">Seu dia de rei <span class="cut">começa na cadeira.</span></h1>
+      <p class="hero__lede">Do social na tesoura ao jit fade, do platinado às tranças. Na Sev7en, o corte sai do jeito que você imaginou, do básico ao avançado. Escolha seu barbeiro e garanta o horário pelo WhatsApp.</p>
       <div class="hero__cta">
         <a class="btn" href="#agendar">Agendar horário</a>
-        <a class="btn btn--ghost" href="#servicos">Ver preços</a>
+        <a class="btn btn--ghost" href="#cortes">Ver os cortes</a>
       </div>
       <dl class="facts">
-        <div><dt>Corte + barba</dt><dd>40 min</dd></div>
-        <div><dt>Cadeiras</dt><dd>4</dd></div>
-        <div><dt>Combo</dt><dd>R$ 85</dd></div>
+        <div><dt>No Google</dt><dd>4,4 <span aria-hidden="true">★</span></dd></div>
+        <div><dt>Atendimento</dt><dd>Seg–Sáb</dd></div>
+        <div><dt>Horário</dt><dd>7h–19h</dd></div>
       </dl>
     </div>
 
     <div class="hero__visual rv">
       <span class="pole" aria-hidden="true"></span>
-      <div class="photo" role="img" aria-label="Foto da cadeira de barbeiro (aguardando imagem real)">
-        <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M30 92h60M36 92V62M84 92V62M30 62h60v-6a8 8 0 0 0-8-8H38a8 8 0 0 0-8 8z"/><path d="M40 48V24a8 8 0 0 1 8-8h24a8 8 0 0 1 8 8v24"/><path d="M46 104h28M60 92v12"/></svg>
-        <span class="photo__tag">Foto 4:5 · a cadeira</span>
+      <div class="photo">
+        <img src="assets/img/hero-corte.webp" width="1100" height="1125" fetchpriority="high" alt="Cliente com corte degradê e risco na lateral, feito na Sev7en Barber">
       </div>
       <div class="week" role="group" aria-labelledby="week-title">
-        <h2 id="week-title">Horário</h2>
+        <h2 id="week-title">Atendimento</h2>
         <p class="status"><span data-status></span></p>
         <dl>
-          <dt>Ter a sex</dt><dd>9h–20h</dd>
-          <dt>Sábado</dt><dd>8h–18h</dd>
-          <dt>Dom e seg</dt><dd>Fechado</dd>
+          <dt>Seg a sáb</dt><dd>7h–19h</dd>
+          <dt>Domingo</dt><dd>Fechado</dd>
         </dl>
       </div>
     </div>
   </section>
 
-  <!-- 2. Serviços: sem preço surpresa -->
-  <section class="wrap sec" id="servicos" aria-labelledby="servicos-title">
+  <!-- 2. Cortes -->
+  <section class="wrap sec" id="cortes" aria-labelledby="cortes-title">
     <div class="sec__head rv">
-      <p class="label"><span class="num">01</span>Preços</p>
-      <h2 id="servicos-title">O preço está na parede. O valor é esse.</h2>
-      <p>Você sabe quanto vai pagar antes de sair de casa. Toque no serviço e ele já entra no seu agendamento.</p>
+      <p class="label"><span class="num">01</span>Cortes</p>
+      <h2 id="cortes-title">Do básico ao avançado.</h2>
+      <p>Escolha o seu. Um toque e ele já entra no agendamento.</p>
     </div>
     <div class="board rv">
-      <p class="board__head"><span>Tabela · ter a sáb</span><span>em reais</span></p>
+      <p class="board__head"><span>Cardápio da casa</span><span>Seg a sáb</span></p>
       <ol>
-        <li><a href="#agendar" data-service="Corte"><span class="num">01</span><span class="board__name">Corte</span><span class="board__desc">Máquina e tesoura no estilo que você pedir, acabamento na navalha</span><span class="board__price"><b>55</b><small>30 min</small></span></a></li>
-        <li><a href="#agendar" data-service="Barba"><span class="num">02</span><span class="board__name">Barba</span><span class="board__desc">Toalha quente, lâmina nova e pós-barba</span><span class="board__price"><b>40</b><small>25 min</small></span></a></li>
-        <li><a href="#agendar" data-service="Corte + barba"><span class="num">03</span><span class="board__name">Corte + barba</span><span class="board__desc">O serviço completo de uma vez só. Sai pronto para a semana</span><span class="board__price"><b>85</b><small>40 min</small></span></a></li>
-        <li><a href="#agendar" data-service="Pezinho"><span class="num">04</span><span class="board__name">Pezinho</span><span class="board__desc">Nuca e laterais entre um corte e outro, para o desenho durar</span><span class="board__price"><b>25</b><small>15 min</small></span></a></li>
-        <li><a href="#agendar" data-service="Infantil"><span class="num">05</span><span class="board__name">Infantil</span><span class="board__desc">Até 10 anos, com banquinho e paciência</span><span class="board__price"><b>45</b><small>30 min</small></span></a></li>
-        <li><a href="#agendar" data-service="Sobrancelha"><span class="num">06</span><span class="board__name">Sobrancelha</span><span class="board__desc">Só o contorno, na navalha. Fica natural</span><span class="board__price"><b>15</b><small>10 min</small></span></a></li>
+        <li><a href="#agendar" data-service="Corte social"><span class="num">01</span><span class="board__name">Social</span><span class="board__desc">Na tesoura ou na máquina, alinhado e no padrão da casa</span><span class="board__go">Agendar →</span></a></li>
+        <li><a href="#agendar" data-service="Jit fade"><span class="num">02</span><span class="board__name">Jit fade</span><span class="board__desc">Diferenciado ou texturizado, com o volume que você quiser em cima</span><span class="board__go">Agendar →</span></a></li>
+        <li><a href="#agendar" data-service="Taper fade"><span class="num">03</span><span class="board__name">Taper fade</span><span class="board__desc">Degradê baixo na costeleta e na nuca, combina com qualquer estilo</span><span class="board__go">Agendar →</span></a></li>
+        <li><a href="#agendar" data-service="Freestyle"><span class="num">04</span><span class="board__name">Freestyle</span><span class="board__desc">Risco e desenho na lateral, à mão livre</span><span class="board__go">Agendar →</span></a></li>
+        <li><a href="#agendar" data-service="Nevou (platinado)"><span class="num">05</span><span class="board__name">Nevou</span><span class="board__desc">Platinado completo, junto com o fade que você escolher</span><span class="board__go">Agendar →</span></a></li>
+        <li><a href="#agendar" data-service="Tranças"><span class="num">06</span><span class="board__name">Tranças</span><span class="board__desc">Em parceria com a DNA Afro by Ane Braids. Fica ainda melhor com taper</span><span class="board__go">Agendar →</span></a></li>
+        <li><a href="#agendar" data-service="Barba"><span class="num">07</span><span class="board__name">Barba</span><span class="board__desc">Desenho, alinhamento e acabamento</span><span class="board__go">Agendar →</span></a></li>
       </ol>
+      <p class="board__note">O valor de cada corte você confirma no WhatsApp, antes de vir.</p>
     </div>
+
+    <h3 class="sr-only">Cortes feitos na casa</h3>
+    <div class="gallery rv">
+      <figure><img src="assets/img/cortes/cacheado-risco.webp" width="387" height="400" loading="lazy" alt="Cabelo cacheado com degradê e risco na lateral"><figcaption>Fade + freestyle</figcaption></figure>
+      <figure><img src="assets/img/cortes/nevou.webp" width="387" height="424" loading="lazy" alt="Cabelo platinado com degradê e risco"><figcaption>Nevou</figcaption></figure>
+      <figure><img src="assets/img/cortes/trancas.webp" width="387" height="392" loading="lazy" alt="Tranças nagô com degradê nas laterais"><figcaption>Tranças + taper</figcaption></figure>
+      <figure><img src="assets/img/cortes/social-tesoura.webp" width="387" height="386" loading="lazy" alt="Corte social na tesoura, visto de lado"><figcaption>Social na tesoura</figcaption></figure>
+      <figure><img src="assets/img/cortes/penteado.webp" width="387" height="427" loading="lazy" alt="Cabelo liso penteado para trás com degradê"><figcaption>Taper fade</figcaption></figure>
+      <figure><img src="assets/img/cortes/fade.webp" width="387" height="424" loading="lazy" alt="Cabelo crespo curto com degradê baixo"><figcaption>Fade</figcaption></figure>
+      <figure><img src="assets/img/cortes/cacheado.webp" width="387" height="399" loading="lazy" alt="Cabelo cacheado com franja, em preto e branco"><figcaption>Cacheado</figcaption></figure>
+    </div>
+    <p class="gallery__more">Tem corte novo toda semana no <a href="https://www.instagram.com/sev7enbarber/" target="_blank" rel="noopener">@sev7enbarber<span class="sr-only"> (abre o Instagram)</span></a>.</p>
   </section>
 
-  <!-- 3. Mecanismo: três compromissos -->
-  <section class="wrap sec" id="como" aria-labelledby="como-title" style="padding-top:0">
+  <!-- 3. A casa -->
+  <section class="wrap sec" id="casa" aria-labelledby="casa-title" style="padding-top:0">
     <div class="sec__head rv">
-      <p class="label"><span class="num">02</span>Por que aqui</p>
-      <h2 id="como-title">Três coisas que a gente não negocia.</h2>
+      <p class="label"><span class="num">02</span>A casa</p>
+      <h2 id="casa-title">Um lugar feito para você voltar.</h2>
     </div>
 
     <article class="mech rv">
-      <div class="photo" role="img" aria-label="Foto do espelho da barbearia (aguardando imagem real)">
-        <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="48" r="30"/><path d="M60 78v26M44 104h32"/></svg>
-        <span class="photo__tag">Foto 5:4 · o espelho</span>
-      </div>
+      <div class="photo"><img src="assets/img/fachada.webp" width="387" height="427" loading="lazy" alt="Fachada preta da Sev7en Barber com o letreiro da coroa"></div>
       <div>
-        <p class="num">01 · Seu horário</p>
-        <h3>Marcou às 10h? Senta às 10h.</h3>
-        <p>A cadeira fica no seu nome. Nada de chegar cedo para garantir a vez nem perder o sábado olhando o relógio. Corte e barba em 40 minutos, e o resto do dia é seu.</p>
-        <p class="mech__fact"><b>40</b> minutos para corte e barba</p>
+        <p class="num">01 · O endereço</p>
+        <h3>Fachada preta, coroa no letreiro.</h3>
+        <p>Av. Tocantins, 184, no Flamboyant. Não tem como passar sem ver. De segunda a sábado, a porta abre às 7h e fecha às 19h.</p>
+        <p class="mech__fact"><b>6</b> dias por semana de cadeira disponível</p>
       </div>
     </article>
 
     <article class="mech mech--flip rv">
-      <div class="photo" role="img" aria-label="Foto da barba feita na navalha (aguardando imagem real)">
-        <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M18 74l54-48a10 10 0 0 1 14 14L38 92z"/><path d="M38 92l-14 8 8-14"/></svg>
-        <span class="photo__tag">Foto 5:4 · a navalha</span>
-      </div>
+      <div class="photo"><img src="assets/img/cadeira.webp" width="387" height="425" loading="lazy" alt="Cadeira de barbeiro preta em frente ao espelho iluminado"></div>
       <div>
-        <p class="num">02 · Sua pele</p>
-        <h3>Lâmina nova, aberta na sua frente.</h3>
-        <p>Toda barba começa com lâmina descartável nova e toalha quente. Entre um cliente e outro, o material vai para a autoclave. Higiene que você vê acontecer, não que você precisa imaginar.</p>
-        <p class="mech__fact"><b>3</b> minutos de toalha quente</p>
-      </div>
-    </article>
-
-    <article class="mech rv">
-      <div class="photo" role="img" aria-label="Foto da equipe na barbearia (aguardando imagem real)">
-        <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="40" cy="44" r="12"/><circle cx="80" cy="44" r="12"/><path d="M18 96c2-16 12-26 22-26s20 10 22 26M58 96c2-16 12-26 22-26s20 10 22 26"/></svg>
-        <span class="photo__tag">Foto 5:4 · a equipe</span>
-      </div>
-      <div>
-        <p class="num">03 · Seu barbeiro</p>
-        <h3>Escolha quem corta. Toda vez.</h3>
-        <p>Quem acertou seu corte uma vez acerta de novo. Marque sempre com o mesmo barbeiro e pare de explicar tudo do zero a cada visita.</p>
-        <ul class="crew" aria-label="Barbeiros">
-          <li><span class="crew__ini" aria-hidden="true">V</span><b>Valdir</b><span>Navalha</span></li>
-          <li><span class="crew__ini" aria-hidden="true">D</span><b>Diego</b><span>Degradê</span></li>
-          <li><span class="crew__ini" aria-hidden="true">R</span><b>Rafa</b><span>Tesoura</span></li>
-          <li><span class="crew__ini" aria-hidden="true">T</span><b>Tico</b><span>Infantil</span></li>
-        </ul>
+        <p class="num">02 · A cadeira</p>
+        <h3>Espelho iluminado, cadeira de rei.</h3>
+        <p>Ambiente preto e dourado, luz no ponto certo e uma equipe que trabalha no detalhe. Quem já veio fala do lugar antes de falar do corte.</p>
+        <p class="mech__fact"><b>4,4</b> de nota no Google</p>
       </div>
     </article>
   </section>
 
-  <!-- 4. Processo: sem medo do desconhecido -->
-  <section class="clock" id="tempo" aria-labelledby="tempo-title">
+  <!-- 4. Equipe -->
+  <section class="wrap sec" id="equipe" aria-labelledby="equipe-title" style="padding-top:0">
+    <div class="sec__head rv">
+      <p class="label"><span class="num">03</span>Barbeiros</p>
+      <h2 id="equipe-title">Escolha quem corta.</h2>
+      <p>Achou o seu barbeiro? Marque com ele de novo e pare de explicar o corte do zero.</p>
+    </div>
+    <ul class="crew rv">
+      <li><div class="crew__photo"><img src="assets/img/equipe/vitao.webp" width="400" height="500" loading="lazy" alt="Barbeiro Vitão"></div><b>Vitão</b><a href="#agendar" data-barber="Vitão" aria-label="Agendar com o Vitão">Agendar →</a></li>
+      <li><div class="crew__photo"><img src="assets/img/equipe/luizin.webp" width="400" height="500" loading="lazy" alt="Barbeiro Luizin"></div><b>Luizin</b><a href="#agendar" data-barber="Luizin" aria-label="Agendar com o Luizin">Agendar →</a></li>
+      <li><div class="crew__photo"><img src="assets/img/equipe/pedro.webp" width="400" height="500" loading="lazy" alt="Barbeiro Pedro"></div><b>Pedro</b><a href="#agendar" data-barber="Pedro" aria-label="Agendar com o Pedro">Agendar →</a></li>
+      <li><div class="crew__photo"><img src="assets/img/equipe/nicolas.webp" width="400" height="500" loading="lazy" alt="Barbeiro Nicolas"></div><b>Nicolas</b><a href="#agendar" data-barber="Nicolas" aria-label="Agendar com o Nicolas">Agendar →</a></li>
+    </ul>
+  </section>
+
+  <!-- 5. Avaliações (Google, transcritas como estão) -->
+  <section class="wrap sec" id="avaliacoes" aria-labelledby="avaliacoes-title" style="padding-top:0">
+    <div class="sec__head rv">
+      <p class="label">Quem senta, recomenda</p>
+      <h2 id="avaliacoes-title">O que dizem no Google.</h2>
+    </div>
+    <div class="reviews rv">
+      <div class="score">
+        <b>4,4</b>
+        <span><span class="stars" aria-hidden="true">★★★★★</span> 7 avaliações no Google</span>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=SEVEN+BARBER+Av.+Tocantins+184+Chapad%C3%A3o+do+Sul+MS" target="_blank" rel="noopener">Ver no Google Maps ↗<span class="sr-only"> (abre o Google Maps)</span></a>
+      </div>
+      <blockquote class="quote">
+        <p>Ótimo corte de cabelo e excelente atendimento Melhor barbearia de Chapadão</p>
+        <footer>Cliente no Google</footer>
+      </blockquote>
+      <blockquote class="quote">
+        <p>Pense em uma ambiente, agradável pessoal com atendimento muito bom. E essa barbearia.</p>
+        <footer><span class="stars" aria-label="5 estrelas">★★★★★</span> · Edemilton S., no Google</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- 6. Como agendar -->
+  <section class="clock" id="como" aria-labelledby="como-title">
     <div class="wrap sec">
       <div class="sec__head rv">
-        <p class="label"><span class="num">03</span>Na cadeira</p>
-        <h2 id="tempo-title">Seus 40 minutos, do começo ao talco.</h2>
-        <p>Nada de surpresa no meio do corte. Você sabe o que vai acontecer antes de sentar.</p>
+        <p class="label">Como funciona</p>
+        <h2 id="como-title">Três passos até a cadeira.</h2>
       </div>
       <ol class="steps">
-        <li class="rv"><time datetime="PT0M">00<small>min</small></time><div><h3>Você chega e senta.</h3><p>Sem fila e sem ficar em pé. A cadeira está pronta, com o barbeiro que você marcou.</p></div></li>
-        <li class="rv"><time datetime="PT5M">05<small>min</small></time><div><h3>A conversa vem antes da tesoura.</h3><p>Lavagem e o combinado: você mostra o que quer, o barbeiro sugere, e o corte só começa quando vocês concordam.</p></div></li>
-        <li class="rv"><time datetime="PT15M">15<small>min</small></time><div><h3>Máquina e tesoura.</h3><p>Volume, degradê e desenho, com espelho na mão para você acompanhar e pedir ajuste na hora.</p></div></li>
-        <li class="rv"><time datetime="PT35M">35<small>min</small></time><div><h3>Navalha e toalha quente.</h3><p>A toalha prepara a pele e a navalha deixa contorno e barba com a borda limpa.</p></div></li>
-        <li class="rv"><time datetime="PT40M">40<small>min</small></time><div><h3>Pronto para a semana.</h3><p>Talco, uma última olhada no espelho e você sai na régua.</p></div></li>
+        <li class="rv"><span class="steps__n" aria-hidden="true">01</span><div><h3>Escolha o corte e o barbeiro.</h3><p>Ou deixe "quem estiver livre" e a casa encaixa você no primeiro horário.</p></div></li>
+        <li class="rv"><span class="steps__n" aria-hidden="true">02</span><div><h3>Mande pelo WhatsApp.</h3><p>O site monta a mensagem pronta. A barbearia responde confirmando o horário e o valor.</p></div></li>
+        <li class="rv"><span class="steps__n" aria-hidden="true">03</span><div><h3>Chegue e sente.</h3><p>Sua cadeira já tem nome. É só aproveitar o seu dia de rei.</p></div></li>
       </ol>
     </div>
   </section>
 
-  <!-- 5. Agendamento -->
+  <!-- 7. Agendamento -->
   <section class="wrap sec" id="agendar" aria-labelledby="agendar-title">
     <div class="book">
       <div class="sec__head rv">
         <p class="label"><span class="num">04</span>Agendar</p>
         <h2 id="agendar-title">Garanta sua cadeira.</h2>
-        <p>Quatro campos e o pedido sai pronto pelo seu WhatsApp. A barbearia responde confirmando o horário. Sem cadastro, sem aplicativo e sem pagar nada antes.</p>
+        <p>Quatro campos e o pedido sai pronto pelo seu WhatsApp. Sem cadastro, sem aplicativo e sem pagar nada antes.</p>
       </div>
 
       <div>
@@ -234,18 +263,18 @@
           </div>
           <div class="form__two">
             <div class="field">
-              <label for="servico">Serviço</label>
+              <label for="servico">Corte</label>
               <select id="servico" name="servico" aria-describedby="servico-erro" required>
-                <option value="">Escolha o serviço</option>
-                <option>Corte</option><option>Barba</option><option>Corte + barba</option>
-                <option>Pezinho</option><option>Infantil</option><option>Sobrancelha</option>
+                <option value="">Escolha o corte</option>
+                <option>Corte social</option><option>Jit fade</option><option>Taper fade</option><option>Freestyle</option>
+                <option>Nevou (platinado)</option><option>Tranças</option><option>Barba</option><option>Corte + barba</option>
               </select>
               <p class="field__error" id="servico-erro" aria-live="polite"></p>
             </div>
             <div class="field">
               <label for="barbeiro">Barbeiro</label>
               <select id="barbeiro" name="barbeiro" aria-describedby="barbeiro-erro" required>
-                <option>Quem estiver livre</option><option>Valdir</option><option>Diego</option><option>Rafa</option><option>Tico</option>
+                <option>Quem estiver livre</option><option>Vitão</option><option>Luizin</option><option>Pedro</option><option>Nicolas</option>
               </select>
               <p class="field__error" id="barbeiro-erro" aria-live="polite"></p>
             </div>
@@ -258,14 +287,14 @@
             <p class="field__error" id="quando-erro" aria-live="polite"></p>
           </div>
           <button class="btn btn--block" type="submit">Agendar horário</button>
-          <p class="form__note" id="agenda-nota">Você paga só na barbearia, depois do corte.</p>
+          <p class="form__note" id="agenda-nota">A barbearia confirma horário e valor pelo WhatsApp.</p>
         </form>
 
         <div class="result" id="resultado" tabindex="-1" hidden aria-labelledby="resultado-title">
           <h3 id="resultado-title">Quase lá: falta enviar.</h3>
-          <p>Seu pedido está pronto. Envie pelo WhatsApp e aguarde a barbearia confirmar o horário. A cadeira fica no seu nome a partir da resposta.</p>
+          <p>Seu pedido está pronto. Envie pelo WhatsApp e aguarde a barbearia confirmar. A cadeira é sua a partir da resposta.</p>
           <pre id="resultado-msg"></pre>
-          <p class="result__warn" id="resultado-pendente" hidden>O número de WhatsApp da barbearia ainda não foi configurado no site, então o envio direto está desligado. Copie a mensagem e mande para a barbearia.</p>
+          <p class="result__warn" id="resultado-pendente" hidden>O envio direto pelo WhatsApp não está disponível agora. Copie a mensagem e mande para (67) 99659-3713.</p>
           <div class="result__actions">
             <a class="btn" id="resultado-wa" href="#agendar" target="_blank" rel="noopener" hidden>Enviar pelo WhatsApp</a>
             <button class="btn btn--ghost" id="resultado-copiar" type="button">Copiar mensagem</button>
@@ -277,81 +306,87 @@
     </div>
   </section>
 
-  <!-- 6. Objeções (FAQ) -->
-  <section class="wrap sec faq-sec" id="duvidas" aria-labelledby="duvidas-title" style="padding-top:0">
+  <!-- 8. Dúvidas -->
+  <section class="wrap sec" id="duvidas" aria-labelledby="duvidas-title" style="padding-top:0">
     <div class="sec__head rv">
       <p class="label"><span class="num">05</span>Antes de vir</p>
       <h2 id="duvidas-title">Primeira vez aqui? Respondido.</h2>
     </div>
     <div class="faq rv">
       <details>
+        <summary>Quanto custa o corte?</summary>
+        <p>O valor depende do corte. Pergunte no WhatsApp na hora de agendar e você já vem sabendo o preço.</p>
+      </details>
+      <details>
+        <summary>Que dias e horários vocês atendem?</summary>
+        <p>De segunda a sábado, das 7h às 19h. Domingo a casa fecha.</p>
+      </details>
+      <details>
         <summary>Preciso pagar alguma coisa para agendar?</summary>
-        <p>Não. Agendar é só mandar uma mensagem. Você paga na barbearia, depois do corte, o valor que está na tabela.</p>
+        <p>Não. Agendar é só mandar a mensagem pelo WhatsApp. O pagamento é na barbearia.</p>
       </details>
       <details>
         <summary>Como eu sei que o horário ficou marcado?</summary>
-        <p>A barbearia responde no WhatsApp com o horário exato. A cadeira está no seu nome a partir dessa resposta.</p>
+        <p>A barbearia responde no WhatsApp com o horário exato. A cadeira é sua a partir dessa resposta.</p>
+      </details>
+      <details>
+        <summary>Vocês fazem tranças?</summary>
+        <p>Fazemos, em parceria com a DNA Afro by Ane Braids. Dá para combinar a trança com o taper fade. <a href="#agendar" data-service="Tranças">Agendar tranças</a></p>
       </details>
       <details>
         <summary>Não sei que corte pedir. E agora?</summary>
-        <p>Normal. Antes de começar, você conta como usa o cabelo no dia a dia e o barbeiro sugere. A tesoura só encosta depois que vocês combinam.</p>
-      </details>
-      <details>
-        <summary>Posso levar meu filho?</summary>
-        <p>Pode. O corte infantil é para crianças até 10 anos. Agende escolhendo <a href="#agendar" data-service="Infantil">Infantil</a> no serviço.</p>
-      </details>
-      <details>
-        <summary>Preciso mudar o horário. Como faço?</summary>
-        <p>Responda na mesma conversa do WhatsApp, o quanto antes. A gente procura outro horário para você.</p>
+        <p>Mande uma foto de referência no WhatsApp ou converse com o barbeiro antes de começar. Ele te ajuda a escolher.</p>
       </details>
     </div>
   </section>
 
-  <!-- 7. Fechamento -->
+  <!-- 9. Fechamento -->
   <section class="wrap sec end" aria-labelledby="end-title">
-    <p class="label rv">A régua está esperando</p>
-    <h2 id="end-title" class="rv">Sua cadeira tem nome. Falta o seu.</h2>
-    <p class="end__lede rv">Escolha o dia agora e chegue só na hora de sentar.</p>
+    <img class="end__crown rv" src="assets/img/logo-v7.png" width="234" height="234" loading="lazy" alt="">
+    <h2 id="end-title" class="rv">A coroa está pronta. Falta você.</h2>
+    <p class="end__lede rv">Escolha o dia e chegue só na hora de sentar.</p>
     <a class="btn rv" href="#agendar">Agendar horário</a>
   </section>
 </main>
 
-<!-- 8. Rodapé -->
+<!-- 10. Rodapé -->
 <footer class="footer">
   <div class="wrap">
     <div class="footer__grid">
       <div>
-        <a class="logo" href="#topo">SEVEN <span>BARBER</span></a>
-        <p style="margin-top:.75rem;max-width:32ch">Barbearia no Flamboyant, em Chapadão do Sul. Hora marcada, preço na parede e o barbeiro que você escolher.</p>
+        <img class="footer__logo" src="assets/img/logo-sev7en.png" width="251" height="189" loading="lazy" alt="Sev7en Barber">
+        <p style="margin-top:.75rem;max-width:30ch">Cortes do básico ao avançado, no Flamboyant, em Chapadão do Sul.</p>
       </div>
       <div>
         <h2>Onde</h2>
         <address>Av. Tocantins, 184 – Flamboyant<br>Chapadão do Sul – MS<br>79560-000</address>
-        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=SEVEN+BARBER+Av.+Tocantins+184+Chapad%C3%A3o+do+Sul+MS" target="_blank" rel="noopener">Ver no mapa <span aria-hidden="true">↗</span><span class="sr-only"> (abre o Google Maps)</span></a></p>
+        <p class="footer__links"><a href="https://www.google.com/maps/search/?api=1&amp;query=SEVEN+BARBER+Av.+Tocantins+184+Chapad%C3%A3o+do+Sul+MS" target="_blank" rel="noopener">Como chegar ↗<span class="sr-only"> (abre o Google Maps)</span></a></p>
       </div>
       <div>
         <h2>Horário</h2>
         <dl>
-          <dt>Ter a sex</dt><dd>9h–20h</dd>
-          <dt>Sábado</dt><dd>8h–18h</dd>
-          <dt>Dom e seg</dt><dd>Fechado</dd>
+          <dt>Seg a sáb</dt><dd>7h–19h</dd>
+          <dt>Domingo</dt><dd>Fechado</dd>
         </dl>
       </div>
       <div>
         <h2>Contato</h2>
-        <p>WhatsApp: <span class="pend">a definir</span><br>Instagram: <a href="https://www.instagram.com/sev7enbarber/" target="_blank" rel="noopener">@sev7enbarber<span class="sr-only"> (abre o Instagram)</span></a></p>
+        <p class="footer__links">
+          <a href="https://wa.me/5567996593713" target="_blank" rel="noopener">WhatsApp (67) 99659-3713<span class="sr-only"> (abre o WhatsApp)</span></a>
+          <a href="tel:+5567996593714">Ligar (67) 99659-3714</a>
+          <a href="https://www.instagram.com/sev7enbarber/" target="_blank" rel="noopener">Instagram @sev7enbarber<span class="sr-only"> (abre o Instagram)</span></a>
+        </p>
       </div>
     </div>
     <div class="footer__bottom">
-      <span>© <span data-year>2026</span> Seven Barber · CNPJ <span class="pend">a definir</span></span>
+      <span>© <span data-year>2026</span> Sev7en Barber</span>
       <a href="#topo">Voltar ao topo ↑</a>
     </div>
-    <p class="demo-note">Versão de demonstração: preços, horários, nomes da equipe e tempos de serviço são exemplos e precisam ser confirmados pela barbearia. As fotos entram nos espaços marcados, nas proporções indicadas.</p>
   </div>
 </footer>
 
 <div class="mbar" id="mbar">
-  <p class="status"><span data-status>Ter a sex 9h–20h · sáb 8h–18h</span></p>
+  <p class="status"><span data-status>Seg a sáb · 7h às 19h</span></p>
   <a class="btn" href="#agendar">Agendar horário</a>
 </div>
 </body>
