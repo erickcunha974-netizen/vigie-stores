@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Risca Barbearia — corte e barba com hora marcada</title>
+<meta name="claude:search" content="Site de uma página para uma barbearia de bairro, com placa de preços, horário de funcionamento ao vivo e agendamento que monta o pedido para o WhatsApp. Visual de papel quente, letreiro condensado e poste listrado de barbeiro. Landing page de serviço local com hora marcada.">
+<meta name="description" content="Barbearia com hora marcada: corte e barba em 40 minutos, preço na parede e o barbeiro que você escolher. Agende pelo WhatsApp.">
+<meta name="theme-color" content="#e8dfcd">
+<link rel="canonical" href="https://risca.example/">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Risca Barbearia">
+<meta property="og:title" content="Risca Barbearia — Na régua.">
+<meta property="og:description" content="Corte e barba em 40 minutos, com hora marcada e o barbeiro que você escolher.">
+<meta property="og:image" content="assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/sections.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BarberShop",
+  "name": "Risca Barbearia",
+  "description": "Barbearia com hora marcada. Corte e barba em 40 minutos.",
+  "priceRange": "R$ 15–85",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "20:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "18:00" }
+  ]
+}
+</script>
+<script type="module" src="assets/js/main.js"></script>
+</head>
+<body id="topo">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="header">
+  <div class="wrap header__row">
+    <a class="logo" href="#topo" aria-label="Risca Barbearia, voltar ao topo">RISCA<span>.</span></a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#servicos"><span class="num">01</span>Serviços</a>
+      <a href="#como"><span class="num">02</span>Como é</a>
+      <a href="#tempo"><span class="num">03</span>Os 40 minutos</a>
+      <a href="#agendar"><span class="num">04</span>Agendar</a>
+    </nav>
+    <p class="status" aria-live="polite"><span data-status>Ter a sex 9h–20h · sáb 8h–18h</span></p>
+    <a class="btn header__cta" href="#agendar">Agendar horário</a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+  <nav class="menu" id="menu" aria-label="Menu">
+    <ol>
+      <li><a href="#servicos"><span class="num">01</span>Serviços</a></li>
+      <li><a href="#como"><span class="num">02</span>Como é</a></li>
+      <li><a href="#tempo"><span class="num">03</span>Os 40 minutos</a></li>
+      <li><a href="#agendar"><span class="num">04</span>Agendar</a></li>
+    </ol>
+    <a class="btn btn--block" href="#agendar">Agendar horário</a>
+  </nav>
+</header>
+
+<main id="conteudo">
+
+  <!-- 2. Hero -->
+  <section class="wrap hero" aria-labelledby="hero-title">
+    <div>
+      <p class="label">Barbearia com hora marcada</p>
+      <h1 id="hero-title">Na <span class="cut">régua.</span></h1>
+      <p class="hero__lede">Corte e barba em 40 minutos, com o barbeiro que você escolher. A cadeira fica no seu nome e ninguém espera em pé.</p>
+      <div class="hero__cta">
+        <a class="btn" href="#agendar">Agendar horário</a>
+        <a class="btn btn--ghost" href="#servicos">Ver preços</a>
+      </div>
+      <dl class="facts">
+        <div><dt>Corte + barba</dt><dd>40 min</dd></div>
+        <div><dt>Cadeiras</dt><dd>4</dd></div>
+        <div><dt>Combo</dt><dd>R$ 85</dd></div>
+      </dl>
+    </div>
+
+    <div class="hero__visual rv">
+      <span class="pole" aria-hidden="true"></span>
+      <div class="photo" role="img" aria-label="Foto da cadeira de barbeiro (aguardando imagem real)">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M30 92h60M36 92V62M84 92V62M30 62h60v-6a8 8 0 0 0-8-8H38a8 8 0 0 0-8 8z"/><path d="M40 48V24a8 8 0 0 1 8-8h24a8 8 0 0 1 8 8v24"/><path d="M46 104h28M60 92v12"/></svg>
+        <span class="photo__tag">Foto 4:5 · a cadeira</span>
+      </div>
+      <div class="week" role="group" aria-labelledby="week-title">
+        <h2 id="week-title">Horário</h2>
+        <p class="status"><span data-status></span></p>
+        <dl>
+          <dt>Ter a sex</dt><dd>9h–20h</dd>
+          <dt>Sábado</dt><dd>8h–18h</dd>
+          <dt>Dom e seg</dt><dd>Fechado</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Serviços (placa) -->
+  <section class="wrap sec" id="servicos" aria-labelledby="servicos-title">
+    <div class="sec__head rv">
+      <p class="label"><span class="num">01</span>Serviços</p>
+      <h2 id="servicos-title">Preço na parede, antes de sentar.</h2>
+      <p>Toque num serviço e ele já entra no agendamento.</p>
+    </div>
+    <div class="board rv">
+      <p class="board__head"><span>Tabela · ter a sáb</span><span>em reais</span></p>
+      <ol>
+        <li><a href="#agendar" data-service="Corte"><span class="num">01</span><span class="board__name">Corte</span><span class="board__desc">Máquina, tesoura e acabamento na navalha</span><span class="board__price"><b>55</b><small>30 min</small></span></a></li>
+        <li><a href="#agendar" data-service="Barba"><span class="num">02</span><span class="board__name">Barba</span><span class="board__desc">Toalha quente, lâmina nova e pós-barba</span><span class="board__price"><b>40</b><small>25 min</small></span></a></li>
+        <li><a href="#agendar" data-service="Corte + barba"><span class="num">03</span><span class="board__name">Corte + barba</span><span class="board__desc">O combo completo, numa sentada só</span><span class="board__price"><b>85</b><small>40 min</small></span></a></li>
+        <li><a href="#agendar" data-service="Pezinho"><span class="num">04</span><span class="board__name">Pezinho</span><span class="board__desc">Manutenção da nuca e das laterais</span><span class="board__price"><b>25</b><small>15 min</small></span></a></li>
+        <li><a href="#agendar" data-service="Infantil"><span class="num">05</span><span class="board__name">Infantil</span><span class="board__desc">Até 10 anos, com banquinho</span><span class="board__price"><b>45</b><small>30 min</small></span></a></li>
+        <li><a href="#agendar" data-service="Sobrancelha"><span class="num">06</span><span class="board__name">Sobrancelha</span><span class="board__desc">Na navalha, só o contorno</span><span class="board__price"><b>15</b><small>10 min</small></span></a></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 4. Blocos de mecanismo -->
+  <section class="wrap sec" id="como" aria-labelledby="como-title" style="padding-top:0">
+    <div class="sec__head rv">
+      <p class="label"><span class="num">02</span>Como é</p>
+      <h2 id="como-title">Hora marcada é hora cumprida.</h2>
+    </div>
+
+    <article class="mech rv">
+      <div class="photo" role="img" aria-label="Foto do espelho da barbearia (aguardando imagem real)">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="48" r="30"/><path d="M60 78v26M44 104h32"/></svg>
+        <span class="photo__tag">Foto 5:4 · o espelho</span>
+      </div>
+      <div>
+        <p class="num">01 · O tempo</p>
+        <h3>Quarenta minutos, do shampoo ao talco.</h3>
+        <p>A cadeira fica reservada no seu nome. Você chega no horário, senta e não perde a manhã de sábado esperando a vez.</p>
+        <p class="mech__fact"><b>40</b> minutos para corte e barba</p>
+      </div>
+    </article>
+
+    <article class="mech mech--flip rv">
+      <div class="photo" role="img" aria-label="Foto da barba feita na navalha (aguardando imagem real)">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M18 74l54-48a10 10 0 0 1 14 14L38 92z"/><path d="M38 92l-14 8 8-14"/></svg>
+        <span class="photo__tag">Foto 5:4 · a navalha</span>
+      </div>
+      <div>
+        <p class="num">02 · A lâmina</p>
+        <h3>Lâmina nova em cada barba.</h3>
+        <p>A lâmina descartável é aberta na sua frente. Toalha quente antes da navalha e material esterilizado em autoclave entre um cliente e outro.</p>
+        <p class="mech__fact"><b>3</b> minutos de toalha quente</p>
+      </div>
+    </article>
+
+    <article class="mech rv">
+      <div class="photo" role="img" aria-label="Foto da equipe na barbearia (aguardando imagem real)">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="40" cy="44" r="12"/><circle cx="80" cy="44" r="12"/><path d="M18 96c2-16 12-26 22-26s20 10 22 26M58 96c2-16 12-26 22-26s20 10 22 26"/></svg>
+        <span class="photo__tag">Foto 5:4 · a equipe</span>
+      </div>
+      <div>
+        <p class="num">03 · A mão</p>
+        <h3>Você escolhe com quem corta.</h3>
+        <p>Marcou com um, corta com ele. O corte sai igual toda vez, porque é a mesma mão.</p>
+        <ul class="crew" aria-label="Barbeiros">
+          <li><span class="crew__ini" aria-hidden="true">V</span><b>Valdir</b><span>Navalha</span></li>
+          <li><span class="crew__ini" aria-hidden="true">D</span><b>Diego</b><span>Degradê</span></li>
+          <li><span class="crew__ini" aria-hidden="true">R</span><b>Rafa</b><span>Tesoura</span></li>
+          <li><span class="crew__ini" aria-hidden="true">T</span><b>Tico</b><span>Infantil</span></li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <!-- 6. Processo em etapas -->
+  <section class="clock" id="tempo" aria-labelledby="tempo-title">
+    <div class="wrap sec">
+      <div class="sec__head rv">
+        <p class="label"><span class="num">03</span>Os 40 minutos</p>
+        <h2 id="tempo-title">Do momento em que você senta até o talco.</h2>
+      </div>
+      <ol class="steps">
+        <li class="rv"><time datetime="PT0M">00<small>min</small></time><div><h3>Você chega e senta.</h3><p>Sem fila. A cadeira já está no seu nome, com o barbeiro que você marcou.</p></div></li>
+        <li class="rv"><time datetime="PT5M">05<small>min</small></time><div><h3>Lavagem e conversa.</h3><p>Shampoo e o combinado do que você quer, antes de a tesoura encostar.</p></div></li>
+        <li class="rv"><time datetime="PT15M">15<small>min</small></time><div><h3>Máquina e tesoura.</h3><p>Do volume ao desenho, com espelho na mão para você acompanhar e ajustar no caminho.</p></div></li>
+        <li class="rv"><time datetime="PT35M">35<small>min</small></time><div><h3>Navalha.</h3><p>Contorno, barba e toalha quente. A borda fica limpa e a pele não arde.</p></div></li>
+        <li class="rv"><time datetime="PT40M">40<small>min</small></time><div><h3>Pronto.</h3><p>Talco, espelho e você sai na régua.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 7. Agendamento -->
+  <section class="wrap sec" id="agendar" aria-labelledby="agendar-title">
+    <div class="book">
+      <div class="sec__head rv">
+        <p class="label"><span class="num">04</span>Agendar</p>
+        <h2 id="agendar-title">Marca em vinte segundos.</h2>
+        <p>Quatro campos. O pedido segue pelo seu WhatsApp e a gente confirma o horário por lá. Sem cadastro e sem pagar nada antes de sentar.</p>
+      </div>
+
+      <div>
+        <form class="form rv" id="agenda" novalidate aria-describedby="agenda-nota">
+          <div class="field">
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" type="text" autocomplete="given-name" aria-describedby="nome-erro" required>
+            <p class="field__error" id="nome-erro" aria-live="polite"></p>
+          </div>
+          <div class="form__two">
+            <div class="field">
+              <label for="servico">Serviço</label>
+              <select id="servico" name="servico" aria-describedby="servico-erro" required>
+                <option value="">Escolha</option>
+                <option>Corte</option><option>Barba</option><option>Corte + barba</option>
+                <option>Pezinho</option><option>Infantil</option><option>Sobrancelha</option>
+              </select>
+              <p class="field__error" id="servico-erro" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="barbeiro">Barbeiro</label>
+              <select id="barbeiro" name="barbeiro" aria-describedby="barbeiro-erro" required>
+                <option>Tanto faz</option><option>Valdir</option><option>Diego</option><option>Rafa</option><option>Tico</option>
+              </select>
+              <p class="field__error" id="barbeiro-erro" aria-live="polite"></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="quando">Dia e período</label>
+            <select id="quando" name="quando" aria-describedby="quando-erro" required>
+              <option value="">Escolha</option>
+            </select>
+            <p class="field__error" id="quando-erro" aria-live="polite"></p>
+          </div>
+          <button class="btn btn--block" type="submit">Agendar horário</button>
+          <p class="form__note" id="agenda-nota">A gente confirma pelo WhatsApp.</p>
+        </form>
+
+        <div class="result" id="resultado" tabindex="-1" hidden aria-labelledby="resultado-title">
+          <h3 id="resultado-title">Falta um toque.</h3>
+          <p>Seu pedido está pronto. Envie pelo WhatsApp e a gente responde confirmando o horário.</p>
+          <pre id="resultado-msg"></pre>
+          <p class="result__warn" id="resultado-pendente" hidden>O número de WhatsApp da barbearia ainda não foi configurado no site, então o envio direto está desligado. Copie a mensagem e mande para a barbearia.</p>
+          <div class="result__actions">
+            <a class="btn" id="resultado-wa" href="#agendar" target="_blank" rel="noopener" hidden>Abrir no WhatsApp</a>
+            <button class="btn btn--ghost" id="resultado-copiar" type="button">Copiar mensagem</button>
+            <button class="linklike" id="resultado-editar" type="button">Mudar o pedido</button>
+          </div>
+          <p class="field__error" id="resultado-copiado" aria-live="polite" style="color:var(--color-ink-soft)"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Fechamento -->
+  <section class="wrap sec end" aria-labelledby="end-title">
+    <h2 id="end-title" class="rv">Senta que a gente resolve.</h2>
+    <a class="btn rv" href="#agendar">Agendar horário</a>
+  </section>
+</main>
+
+<!-- 9. Rodapé -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <a class="logo" href="#topo">RISCA<span>.</span></a>
+        <p style="margin-top:.75rem;max-width:30ch">Barbearia de bairro, com hora marcada e preço na parede.</p>
+      </div>
+      <div>
+        <h2>Onde</h2>
+        <p><span class="pend">Endereço a definir</span></p>
+      </div>
+      <div>
+        <h2>Horário</h2>
+        <dl>
+          <dt>Ter a sex</dt><dd>9h–20h</dd>
+          <dt>Sábado</dt><dd>8h–18h</dd>
+          <dt>Dom e seg</dt><dd>Fechado</dd>
+        </dl>
+      </div>
+      <div>
+        <h2>Contato</h2>
+        <p>WhatsApp: <span class="pend">a definir</span><br>Instagram: <span class="pend">a definir</span></p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> Risca Barbearia · CNPJ <span class="pend">a definir</span></span>
+      <a href="#topo">Voltar ao topo ↑</a>
+    </div>
+    <p class="demo-note">Versão de demonstração: preços, horários, nomes da equipe e tempos de serviço são exemplos e precisam ser confirmados pela barbearia. As fotos entram nos espaços marcados, nas proporções indicadas.</p>
+  </div>
+</footer>
+</body>
+</html>

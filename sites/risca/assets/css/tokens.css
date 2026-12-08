@@ -1,0 +1,54 @@
+/*
+  VOICE   barbearia de bairro, direta, "a gente"; fato no lugar de adjetivo
+  IDEA    a placa esmaltada de preços e o poste listrado de barbeiro
+  PICTURE foto da cadeira com o poste ao lado; placa escura com os preços
+  COLOUR  papel quente dominante, tinta quase preta, vermelho-sangue de poste como acento
+  TYPE    Anton (letreiro condensado) + Inter (texto)
+  LAYOUT  página única por âncora: header, hero, serviços, mecanismo, 40 minutos, agendar, fechamento, rodapé
+*/
+:root {
+  color-scheme: light;
+
+  /* cor — função, não nome */
+  --color-bg: #e8dfcd;
+  --color-surface: #f4eee1;
+  --color-ink: #131110;
+  --color-ink-soft: #3d3730;
+  --color-muted: #5e584f;          /* 5,3:1 sobre --color-bg */
+  --color-accent: #9b2a1c;         /* 6,3:1 sobre --color-bg */
+  --color-accent-light: #d4705e;   /* sobre fundo escuro */
+  --color-board: #161210;
+  --color-board-text: #f4eee1;
+  --color-board-muted: #a39c91;    /* 6:1 sobre --color-board */
+  --color-rule: rgba(19, 17, 16, .16);
+  --color-rule-dark: rgba(244, 238, 225, .18);
+  --color-danger: #9b2a1c;
+  --color-focus: #1d5fd1;
+
+  /* tipografia */
+  --font-display: 'Anton', 'Impact', 'Arial Narrow', sans-serif;
+  --font-text: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fs-xs: .8125rem;                                 /* 13px */
+  --fs-s: .9375rem;                                  /* 15px */
+  --fs-m: 1.0625rem;                                 /* 17px */
+  --fs-l: clamp(1.125rem, 1rem + .6vw, 1.375rem);
+  --fs-h3: clamp(1.75rem, 1.3rem + 2vw, 2.75rem);
+  --fs-h2: clamp(2.25rem, 1.5rem + 3.6vw, 4.5rem);
+  --fs-h1: clamp(4.5rem, 2rem + 13vw, 13rem);
+
+  /* espaço (base 8) */
+  --s-1: .5rem; --s-2: 1rem; --s-3: 1.5rem; --s-4: 2rem; --s-6: 3rem; --s-8: 4rem;
+  --pad: clamp(1rem, 4.5vw, 3.5rem);
+  --section: clamp(3.5rem, 8vw, 7rem);
+  --max: 1240px;
+
+  /* forma e movimento */
+  --radius: 2px;
+  --shadow: 0 18px 44px rgba(19, 17, 16, .14);
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --ease-io: cubic-bezier(.76, 0, .24, 1);
+  --dur-fast: .2s;
+  --dur-slow: .7s;
+
+  --pole: repeating-linear-gradient(-60deg, var(--color-accent) 0 14px, var(--color-surface) 14px 28px, #1f3f6e 28px 34px, var(--color-surface) 34px 48px);
+}
