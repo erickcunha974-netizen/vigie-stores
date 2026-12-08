@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Risca Barbearia — corte e barba com hora marcada</title>
 <meta name="claude:search" content="Site de uma página para uma barbearia de bairro, com placa de preços, horário de funcionamento ao vivo e agendamento que monta o pedido para o WhatsApp. Visual de papel quente, letreiro condensado e poste listrado de barbeiro. Landing page de serviço local com hora marcada.">
 <meta name="description" content="Barbearia com hora marcada: corte e barba em 40 minutos, preço na parede e o barbeiro que você escolher. Agende pelo WhatsApp.">
@@ -58,16 +58,17 @@
     <a class="btn header__cta" href="#agendar">Agendar horário</a>
     <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
   </div>
-  <nav class="menu" id="menu" aria-label="Menu">
-    <ol>
-      <li><a href="#servicos"><span class="num">01</span>Serviços</a></li>
-      <li><a href="#como"><span class="num">02</span>Como é</a></li>
-      <li><a href="#tempo"><span class="num">03</span>Os 40 minutos</a></li>
-      <li><a href="#agendar"><span class="num">04</span>Agendar</a></li>
-    </ol>
-    <a class="btn btn--block" href="#agendar">Agendar horário</a>
-  </nav>
 </header>
+  <nav class="menu" id="menu" aria-label="Menu">
+  <ol>
+    <li><a href="#servicos"><span class="num">01</span>Serviços</a></li>
+    <li><a href="#como"><span class="num">02</span>Como é</a></li>
+    <li><a href="#tempo"><span class="num">03</span>Os 40 minutos</a></li>
+    <li><a href="#agendar"><span class="num">04</span>Agendar</a></li>
+  </ol>
+  <p class="status menu__status"><span data-status>Ter a sex 9h–20h · sáb 8h–18h</span></p>
+  <a class="btn btn--block" href="#agendar">Agendar horário</a>
+</nav>
 
 <main id="conteudo">
 
@@ -295,5 +296,10 @@
     <p class="demo-note">Versão de demonstração: preços, horários, nomes da equipe e tempos de serviço são exemplos e precisam ser confirmados pela barbearia. As fotos entram nos espaços marcados, nas proporções indicadas.</p>
   </div>
 </footer>
+
+<div class="mbar" id="mbar">
+  <p class="status"><span data-status>Ter a sex 9h–20h · sáb 8h–18h</span></p>
+  <a class="btn" href="#agendar">Agendar horário</a>
+</div>
 </body>
 </html>

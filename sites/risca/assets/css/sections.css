@@ -11,7 +11,7 @@
 .hero__visual { position: relative; display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 10px; }
 .pole { background: var(--pole); background-size: 100% 96px; border-radius: 9px; box-shadow: inset -4px 0 6px rgba(0,0,0,.25), inset 3px 0 4px rgba(255,255,255,.5); animation: pole 6s linear infinite; }
 @keyframes pole { to { background-position: 0 96px; } }
-.hero__visual .photo { aspect-ratio: 4 / 5; }
+.hero__visual .photo { aspect-ratio: 4 / 3; }
 
 .week {
   grid-column: 1 / -1; margin-top: -2.5rem; margin-left: 1.5rem; width: auto; position: relative;
@@ -52,7 +52,7 @@
 /* ===== Blocos de mecanismo ===== */
 .mech { display: grid; gap: var(--s-4); align-items: center; padding-block: var(--s-6); border-top: 1px solid var(--color-rule); }
 .mech:first-of-type { margin-top: var(--s-4); }
-.mech .photo { aspect-ratio: 5 / 4; }
+.mech .photo { aspect-ratio: 16 / 9; }
 .mech h3 { font-size: var(--fs-h3); margin-top: .5rem; max-width: 18ch; }
 .mech p { color: var(--color-ink-soft); max-width: 48ch; margin-top: var(--s-2); }
 .mech__fact { display: flex; align-items: baseline; gap: .6rem; margin-top: var(--s-3); padding-top: .75rem; border-top: 1px solid var(--color-rule); font-size: var(--fs-s); color: var(--color-muted); }
@@ -117,6 +117,8 @@
   .steps li { grid-template-columns: 9rem minmax(0, 1fr); }
 }
 @media (min-width: 900px) {
+  .hero__visual .photo { aspect-ratio: 4 / 5; }
+  .mech .photo { aspect-ratio: 5 / 4; }
   .hero { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); align-items: center; }
   .week { position: absolute; margin: 0; width: 290px; left: -48px; bottom: 32px; }
   .mech { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: var(--s-8); }
@@ -124,4 +126,17 @@
   .book { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
   .footer__grid { grid-template-columns: 1.4fr 1fr 1fr 1fr; }
   .steps li { grid-template-columns: 12rem minmax(0, 1fr); }
+}
+
+@media (max-width: 599px) {
+  .hero { gap: var(--s-4); }
+  .hero__cta .btn { flex: 1 1 auto; }
+  .facts { margin-top: var(--s-4); }
+  .mech { gap: var(--s-3); padding-block: var(--s-4); }
+  .mech h3 { font-size: clamp(1.6rem, 1.2rem + 2vw, 2rem); }
+  .steps li { grid-template-columns: 4.25rem minmax(0, 1fr); gap: var(--s-1) var(--s-2); padding-block: var(--s-2); }
+  .steps time { font-size: 2.5rem; }
+  .steps time small { display: block; margin: .3rem 0 0; }
+  .board a { grid-template-columns: 1.6rem minmax(0, 1fr) auto; gap: .2rem .75rem; padding: .9rem 0; }
+  .footer__bottom a { padding: .75rem 0; }
 }

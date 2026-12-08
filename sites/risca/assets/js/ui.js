@@ -45,3 +45,15 @@ export function initReveal() {
 export function initYear() {
   document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
 }
+
+export function initActionBar() {
+  const bar = document.getElementById('mbar');
+  const targets = [document.querySelector('.hero__cta'), document.getElementById('agendar')].filter(Boolean);
+  if (!bar || !targets.length || !('IntersectionObserver' in window)) return;
+  const visible = new Set();
+  const barWatcher = new IntersectionObserver((entries) => {
+    entries.forEach((e) => (e.isIntersecting ? visible.add(e.target) : visible.delete(e.target)));
+    bar.classList.toggle('is-hidden', visible.size > 0);
+  });
+  targets.forEach((t) => barWatcher.observe(t));
+}
