@@ -1,9 +1,12 @@
-# CLAUDE.md — Risca Barbearia (site)
+# CLAUDE.md — Seven Barber (site)
 
 > Complementa o `CLAUDE.md` da raiz (WebForge Standard). Aqui só o específico deste projeto.
 
 ## Negócio
-- Barbearia de bairro com hora marcada. Objetivo único da página: **agendar horário**
+- **Seven Barber**, Av. Tocantins, 184 – Flamboyant, Chapadão do Sul – MS, 79560-000
+  (lat -18.7893609, lng -52.6104856; dados do Google Maps enviados pelo usuário). Pasta e
+  projeto Vercel ainda se chamam `risca` (nome provisório anterior).
+- Barbearia com hora marcada. Objetivo único da página: **agendar horário**
   (todos os CTAs dizem exatamente "Agendar horário" e apontam para `#agendar`).
 - Direção de texto (voz, tom, regras, jornada por seção): `docs/copy.md`. Todo texto novo segue ela.
 - Estrutura: padrão Profitize "serviço local com agendamento" (header com status ao
@@ -26,10 +29,11 @@
 
 ## Pendências do cliente (não inventar)
 - Número de WhatsApp (`config.js → whatsapp`, só dígitos com 55 + DDD). Sem ele o envio direto fica desligado e o site oferece copiar a mensagem.
-- Endereço, Instagram, CNPJ (rodapé, marcados com `.pend`).
+- Logotipo oficial (hoje o logo é tipográfico "SEVEN BARBER"); paleta pode ser ajustada a ele.
+- Instagram, CNPJ (rodapé, marcados com `.pend`).
 - Confirmar preços, durações, horários, nomes da equipe e processo (hoje são exemplos — aviso no rodapé).
 - Fotos reais: cadeira 4:5, espelho 5:4, navalha 5:4, equipe 5:4 (substituir os `.photo`).
-- Domínio final: atualizar `canonical` e usar URL absoluta em `og:image`.
+- Domínio: hoje `sevenbarber-chapadao.vercel.app` (canonical e og:image absolutos). Se vier domínio próprio, trocar os dois.
 
 ## Decisões
 - Horários aparecem no HTML (hero e rodapé) e no `config.js`. Ao mudar, alterar os três e o JSON-LD.

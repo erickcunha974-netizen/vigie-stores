@@ -3,18 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Risca Barbearia — Chegou, sentou, saiu na régua</title>
+<title>Seven Barber — Barbearia em Chapadão do Sul com hora marcada</title>
 <meta name="claude:search" content="Site de uma página para uma barbearia de bairro, com placa de preços, horário de funcionamento ao vivo, perguntas frequentes e agendamento que monta o pedido para o WhatsApp. Visual de papel quente, letreiro condensado e poste listrado de barbeiro. Landing page de serviço local com hora marcada.">
-<meta name="description" content="Corte e barba com hora marcada: você chega, senta e sai pronto em 40 minutos. Preço na parede e o barbeiro que você escolher. Agende pelo WhatsApp, sem cadastro.">
+<meta name="description" content="Seven Barber, barbearia no Flamboyant em Chapadão do Sul (MS). Corte e barba com hora marcada: você chega, senta e sai pronto. Preço na parede e o barbeiro que você escolher.">
 <meta name="theme-color" content="#e8dfcd">
-<link rel="canonical" href="https://risca.example/">
+<link rel="canonical" href="https://sevenbarber-chapadao.vercel.app/">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:site_name" content="Risca Barbearia">
-<meta property="og:title" content="Risca Barbearia — Chegou, sentou, saiu na régua">
+<meta property="og:site_name" content="Seven Barber">
+<meta property="og:title" content="Seven Barber — Chegou, sentou, saiu na régua">
 <meta property="og:description" content="Hora marcada de verdade, preço na parede e o barbeiro que você escolher. Garanta sua cadeira pelo WhatsApp.">
-<meta property="og:image" content="assets/img/og.jpg">
+<meta property="og:image" content="https://sevenbarber-chapadao.vercel.app/assets/img/og.jpg">
+<meta property="og:url" content="https://sevenbarber-chapadao.vercel.app/">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -31,8 +32,11 @@
 {
   "@context": "https://schema.org",
   "@type": "BarberShop",
-  "name": "Risca Barbearia",
-  "description": "Barbearia de bairro com hora marcada. Corte e barba em 40 minutos, preço na parede e o barbeiro que você escolher.",
+  "name": "Seven Barber",
+  "address": { "@type": "PostalAddress", "streetAddress": "Av. Tocantins, 184 - Flamboyant", "addressLocality": "Chapadão do Sul", "addressRegion": "MS", "postalCode": "79560-000", "addressCountry": "BR" },
+  "geo": { "@type": "GeoCoordinates", "latitude": -18.7893609, "longitude": -52.6104856 },
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=SEVEN+BARBER+Av.+Tocantins+184+Chapad%C3%A3o+do+Sul+MS",
+  "description": "Barbearia no Flamboyant, em Chapadão do Sul, com hora marcada. Corte e barba em 40 minutos, preço na parede e o barbeiro que você escolher.",
   "priceRange": "R$ 15–85",
   "openingHoursSpecification": [
     { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "20:00" },
@@ -60,7 +64,7 @@
 
 <header class="header">
   <div class="wrap header__row">
-    <a class="logo" href="#topo" aria-label="Risca Barbearia, voltar ao topo">RISCA<span>.</span></a>
+    <a class="logo" href="#topo" aria-label="Seven Barber, voltar ao topo">SEVEN <span>BARBER</span></a>
     <nav class="nav" aria-label="Seções">
       <a href="#servicos"><span class="num">01</span>Preços</a>
       <a href="#como"><span class="num">02</span>Por que aqui</a>
@@ -89,7 +93,7 @@
   <!-- 1. Hero: o desejo -->
   <section class="wrap hero" aria-labelledby="hero-title">
     <div>
-      <p class="label">Barbearia de bairro · hora marcada</p>
+      <p class="label">Seven Barber · Chapadão do Sul</p>
       <h1 id="hero-title">Chegou, sentou, <span class="cut">saiu na régua.</span></h1>
       <p class="hero__lede">Sua cadeira fica reservada no seu nome. Corte e barba em 40 minutos, com o barbeiro que você escolheu e o preço que está na parede. Sem fila e sem surpresa no caixa.</p>
       <div class="hero__cta">
@@ -316,12 +320,13 @@
   <div class="wrap">
     <div class="footer__grid">
       <div>
-        <a class="logo" href="#topo">RISCA<span>.</span></a>
-        <p style="margin-top:.75rem;max-width:32ch">Corte e barba com hora marcada, preço na parede e o barbeiro que você escolher.</p>
+        <a class="logo" href="#topo">SEVEN <span>BARBER</span></a>
+        <p style="margin-top:.75rem;max-width:32ch">Barbearia no Flamboyant, em Chapadão do Sul. Hora marcada, preço na parede e o barbeiro que você escolher.</p>
       </div>
       <div>
         <h2>Onde</h2>
-        <p><span class="pend">Endereço a definir</span></p>
+        <address>Av. Tocantins, 184 – Flamboyant<br>Chapadão do Sul – MS<br>79560-000</address>
+        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=SEVEN+BARBER+Av.+Tocantins+184+Chapad%C3%A3o+do+Sul+MS" target="_blank" rel="noopener">Ver no mapa <span aria-hidden="true">↗</span><span class="sr-only"> (abre o Google Maps)</span></a></p>
       </div>
       <div>
         <h2>Horário</h2>
@@ -337,7 +342,7 @@
       </div>
     </div>
     <div class="footer__bottom">
-      <span>© <span data-year>2026</span> Risca Barbearia · CNPJ <span class="pend">a definir</span></span>
+      <span>© <span data-year>2026</span> Seven Barber · CNPJ <span class="pend">a definir</span></span>
       <a href="#topo">Voltar ao topo ↑</a>
     </div>
     <p class="demo-note">Versão de demonstração: preços, horários, nomes da equipe e tempos de serviço são exemplos e precisam ser confirmados pela barbearia. As fotos entram nos espaços marcados, nas proporções indicadas.</p>

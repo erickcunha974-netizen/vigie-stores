@@ -2,7 +2,7 @@
 // Tudo marcado como exemplo precisa ser confirmado com a barbearia.
 
 export const BUSINESS = {
-  name: 'Risca Barbearia',
+  name: 'Seven Barber',
   timeZone: 'America/Sao_Paulo',
 
   // Número que recebe os pedidos, só dígitos com DDI e DDD (ex.: 5516999999999).

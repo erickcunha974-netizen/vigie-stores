@@ -1,4 +1,4 @@
-# Direção de texto — Risca Barbearia
+# Direção de texto — Seven Barber
 
 ## Quem fala e com quem
 - **Quem fala:** o barbeiro de confiança do bairro. Seguro do que faz, sem precisar se gabar.
